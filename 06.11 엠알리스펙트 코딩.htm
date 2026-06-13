@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Respect | 남성을 위한 마음 동반 플랫폼</title>
+  <meta name="description" content="고독과 단절을 겪는 대한민국 남성을 위한 심리케어·마음챙김·관계확장 통합 동반 플랫폼. 혼자가 아닙니다." />
+  <meta property="og:title" content="Mr. Respect — 당신 곁에, 조용히" />
+  <meta property="og:description" content="심리상담·마음챙김·관계확장을 하나의 여정으로 연결합니다." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50:  '#eef2fa',
+              100: '#dce6f5',
+              200: '#b9cde9',
+              300: '#7ea4d4',
+              400: '#4778bb',
+              500: '#2a5aa0',
+              600: '#1c4282',
+              700: '#163469',
+              800: '#0f2347',
+              900: '#0a1830',
+              950: '#060e1d',
+            },
+            warm: {
+              50:  '#faf8f5',
+              100: '#f3ede4',
+              200: '#e5d9c8',
+              300: '#d4c0a3',
+              400: '#bea47c',
+              500: '#a88a5d',
+              600: '#8e7149',
+              700: '#735a3a',
+              800: '#5c4830',
+              900: '#4a3a27',
+            },
+            slate: {
+              750: '#2d3a4a',
+            }
+          },
+          fontFamily: {
+            sans: ['Noto Sans KR', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body class="bg-navy-950 text-gray-200 font-sans antialiased overflow-x-hidden">
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav id="gnb" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="flex items-center justify-between h-18 py-4">
+      <!-- Logo -->
+      <a href="#hero" class="logo-link flex items-center gap-3 group">
+        <div class="logo-emblem w-10 h-10 rounded-lg bg-gradient-to-br from-warm-400 to-warm-600 flex items-center justify-center shadow-lg group-hover:shadow-warm-500/40 transition-all duration-300">
+          <span class="font-serif text-navy-950 font-bold text-lg leading-none">M</span>
+        </div>
+        <div class="flex flex-col leading-tight">
+          <span class="text-white font-bold text-lg tracking-widest">MR.RESPECT</span>
+          <span class="text-warm-400 text-xs tracking-wider font-light">미스터 리스펙트</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden lg:flex items-center gap-8">
+        <li><a href="#about" class="nav-link text-sm text-gray-300 hover:text-warm-300 transition-colors duration-200 tracking-wide">서비스 소개</a></li>
+        <li><a href="#pillars" class="nav-link text-sm text-gray-300 hover:text-warm-300 transition-colors duration-200 tracking-wide">3가지 여정</a></li>
+        <li><a href="#mentors" class="nav-link text-sm text-gray-300 hover:text-warm-300 transition-colors duration-200 tracking-wide">전문가</a></li>
+        <li><a href="#programs" class="nav-link text-sm text-gray-300 hover:text-warm-300 transition-colors duration-200 tracking-wide">프로그램</a></li>
+        <li><a href="#pricing" class="nav-link text-sm text-gray-300 hover:text-warm-300 transition-colors duration-200 tracking-wide">요금제</a></li>
+        <li><a href="#contact" class="nav-cta btn-primary px-5 py-2 rounded-full text-sm font-medium">무료 상담 신청</a></li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg hover:bg-navy-800 transition-colors" aria-label="메뉴 열기">
+        <i class="fas fa-bars text-gray-300 text-xl"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-navy-900/95 backdrop-blur-lg border-t border-navy-800">
+    <ul class="flex flex-col py-4 px-6 gap-1">
+      <li><a href="#about" class="mobile-nav-link block py-3 text-gray-300 hover:text-warm-300 transition-colors border-b border-navy-800/60">서비스 소개</a></li>
+      <li><a href="#pillars" class="mobile-nav-link block py-3 text-gray-300 hover:text-warm-300 transition-colors border-b border-navy-800/60">3가지 여정</a></li>
+      <li><a href="#mentors" class="mobile-nav-link block py-3 text-gray-300 hover:text-warm-300 transition-colors border-b border-navy-800/60">전문가</a></li>
+      <li><a href="#programs" class="mobile-nav-link block py-3 text-gray-300 hover:text-warm-300 transition-colors border-b border-navy-800/60">프로그램</a></li>
+      <li><a href="#pricing" class="mobile-nav-link block py-3 text-gray-300 hover:text-warm-300 transition-colors border-b border-navy-800/60">요금제</a></li>
+      <li class="pt-2"><a href="#contact" class="block text-center btn-primary py-3 rounded-full font-medium">무료 상담 신청</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO SECTION
+═══════════════════════════════════════════ -->
+<section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+  <!-- Background Layers -->
+  <div class="hero-bg absolute inset-0 bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800"></div>
+  <div class="hero-bg-orb absolute top-1/4 right-1/4 w-96 h-96 bg-warm-600/10 rounded-full blur-3xl"></div>
+  <div class="hero-bg-orb-2 absolute bottom-1/3 left-1/5 w-80 h-80 bg-navy-600/20 rounded-full blur-3xl"></div>
+
+  <!-- Subtle grid pattern -->
+  <div class="absolute inset-0 hero-grid opacity-[0.03]"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 pt-24 pb-20 lg:pt-32">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <!-- Left: Copy -->
+      <div class="hero-text-group">
+        <div class="fade-in-up" style="animation-delay:0.1s">
+          <span class="inline-flex items-center gap-2 bg-warm-500/15 border border-warm-500/30 text-warm-300 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-6">
+            <span class="w-1.5 h-1.5 bg-warm-400 rounded-full animate-pulse"></span>
+            대한민국 남성 전용 마음케어 플랫폼
+          </span>
+        </div>
+
+        <h1 class="fade-in-up text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6" style="animation-delay:0.2s">
+          <span class="block text-white">혼자이지만,</span>
+          <span class="block text-white">혼자가 아닌</span>
+          <span class="block hero-highlight">당신 곁에.</span>
+        </h1>
+
+        <p class="fade-in-up text-gray-400 text-lg leading-relaxed mb-4 max-w-lg" style="animation-delay:0.35s">
+          고독과 단절을 겪는 남성들을 위해 심리상담, 마음챙김, 관계확장을<br class="hidden md:block"/>
+          하나의 여정으로 연결합니다.
+        </p>
+        <p class="fade-in-up text-gray-500 text-sm leading-relaxed mb-10 max-w-md" style="animation-delay:0.45s">
+          과장 없이, 조용히, 깊이. <span class="text-warm-400">Mr. Respect</span>는 당신의 존엄을 지킵니다.
+        </p>
+
+        <div class="fade-in-up flex flex-wrap gap-4" style="animation-delay:0.55s">
+          <a href="#contact" class="btn-primary px-8 py-4 rounded-full font-medium text-base inline-flex items-center gap-2 shadow-lg">
+            <i class="fas fa-calendar-check text-sm"></i>
+            무료 첫 상담 신청
+          </a>
+          <a href="#about" class="btn-secondary px-8 py-4 rounded-full font-medium text-base inline-flex items-center gap-2">
+            <i class="fas fa-play-circle text-sm"></i>
+            서비스 알아보기
+          </a>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="fade-in-up mt-14 grid grid-cols-3 gap-6 pt-10 border-t border-navy-800/60" style="animation-delay:0.7s">
+          <div class="text-center">
+            <div class="text-2xl font-bold text-warm-300 mb-1">804만</div>
+            <div class="text-xs text-gray-500 leading-tight">국내 1인가구<br/>(2024년 기준)</div>
+          </div>
+          <div class="text-center border-x border-navy-800/60">
+            <div class="text-2xl font-bold text-warm-300 mb-1">3배↑</div>
+            <div class="text-xs text-gray-500 leading-tight">청년 우울증 환자<br/>(10년 만에)</div>
+          </div>
+          <div class="text-center">
+            <div class="text-2xl font-bold text-warm-300 mb-1">87%</div>
+            <div class="text-xs text-gray-500 leading-tight">남성 심리상담<br/>기피율</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Visual Card -->
+      <div class="hero-visual fade-in-up hidden lg:block" style="animation-delay:0.4s">
+        <div class="relative">
+          <!-- Main Card -->
+          <div class="hero-card bg-navy-800/60 backdrop-blur-xl border border-navy-700/50 rounded-2xl p-8 shadow-2xl">
+            <!-- Card Header -->
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-warm-400 to-warm-600 flex items-center justify-center">
+                <i class="fas fa-user text-navy-950 text-sm"></i>
+              </div>
+              <div>
+                <p class="text-white font-medium text-sm">오늘의 마음 체크인</p>
+                <p class="text-gray-500 text-xs">2026. 06. 11 — 수요일</p>
+              </div>
+              <span class="ml-auto w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+            </div>
+
+            <!-- Mood Tracker -->
+            <div class="mb-6">
+              <p class="text-gray-400 text-xs mb-3 tracking-wide">지금 기분은 어떠신가요?</p>
+              <div class="flex gap-3 justify-between">
+                <button class="mood-btn flex flex-col items-center gap-1 p-3 rounded-xl bg-navy-700/60 hover:bg-warm-600/20 border border-navy-600/40 hover:border-warm-500/50 transition-all duration-200 flex-1">
+                  <span class="text-2xl">😔</span>
+                  <span class="text-xs text-gray-500">힘들어</span>
+                </button>
+                <button class="mood-btn flex flex-col items-center gap-1 p-3 rounded-xl bg-navy-700/60 hover:bg-warm-600/20 border border-navy-600/40 hover:border-warm-500/50 transition-all duration-200 flex-1">
+                  <span class="text-2xl">😐</span>
+                  <span class="text-xs text-gray-500">보통</span>
+                </button>
+                <button class="mood-btn flex flex-col items-center gap-1 p-3 rounded-xl bg-navy-700/60 hover:bg-warm-600/20 border border-navy-600/40 hover:border-warm-500/50 transition-all duration-200 flex-1">
+                  <span class="text-2xl">🙂</span>
+                  <span class="text-xs text-gray-500">괜찮아</span>
+                </button>
+                <button class="mood-btn flex flex-col items-center gap-1 p-3 rounded-xl bg-navy-700/60 hover:bg-warm-600/20 border border-navy-600/40 hover:border-warm-500/50 transition-all duration-200 flex-1">
+                  <span class="text-2xl">😌</span>
+                  <span class="text-xs text-gray-500">좋아</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quote -->
+            <div class="bg-navy-900/60 rounded-xl p-4 border-l-2 border-warm-500/60 mb-4">
+              <p class="text-gray-300 text-sm leading-relaxed italic">"강함은 감정을 숨기는 게 아니라,<br/>감정을 직면하는 용기입니다."</p>
+            </div>
+
+            <!-- Progress -->
+            <div class="flex items-center justify-between">
+              <span class="text-gray-500 text-xs">이번 주 마음챙김</span>
+              <span class="text-warm-400 text-xs font-medium">3/5일 완료</span>
+            </div>
+            <div class="mt-2 h-1.5 bg-navy-700 rounded-full overflow-hidden">
+              <div class="h-full w-3/5 bg-gradient-to-r from-warm-500 to-warm-400 rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-badge-1 absolute -top-5 -right-5 bg-navy-700/90 backdrop-blur border border-navy-600/60 rounded-xl px-4 py-3 shadow-xl">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-shield-alt text-warm-400 text-sm"></i>
+              <span class="text-white text-xs font-medium">완전 익명 보장</span>
+            </div>
+          </div>
+          <div class="floating-badge-2 absolute -bottom-5 -left-5 bg-navy-700/90 backdrop-blur border border-navy-600/60 rounded-xl px-4 py-3 shadow-xl">
+            <div class="flex items-center gap-2">
+              <i class="fas fa-user-md text-warm-400 text-sm"></i>
+              <span class="text-white text-xs font-medium">전문가 실시간 매칭</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+    <span class="text-xs text-gray-500 tracking-widest uppercase">scroll</span>
+    <div class="scroll-arrow w-5 h-8 border-2 border-gray-600 rounded-full flex items-start justify-center pt-1.5">
+      <div class="w-1 h-2 bg-gray-500 rounded-full scroll-dot"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT / PROBLEM SECTION
+═══════════════════════════════════════════ -->
+<section id="about" class="py-24 lg:py-32 relative overflow-hidden">
+  <div class="section-bg-gradient absolute inset-0 bg-gradient-to-b from-navy-950 via-navy-900/50 to-navy-950"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <!-- Section Label -->
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">THE PROBLEM</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight">
+        아무도 묻지 않았습니다.<br/>
+        <span class="text-warm-300">"당신은 괜찮으세요?"</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
+        대한민국 남성은 오늘도 혼자 버팁니다. 약하면 안 된다고 배웠고,<br class="hidden md:block"/>
+        도움을 청하는 것이 부끄럽다고 느꼈습니다.
+      </p>
+    </div>
+
+    <!-- Problem Cards -->
+    <div class="grid md:grid-cols-3 gap-6 mb-20">
+      <div class="problem-card reveal-up" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-8 h-full hover:border-warm-600/30 transition-all duration-300 hover:bg-navy-800/70 group">
+          <div class="w-12 h-12 rounded-xl bg-red-900/30 border border-red-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-user-slash text-red-400 text-lg"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">고립의 일상화</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4">국내 1인가구 804만 명. 그 중 많은 이들이 하루에 단 한 명과도 대화하지 않습니다.</p>
+          <div class="mt-auto pt-4 border-t border-navy-700/40">
+            <span class="text-red-400 text-2xl font-bold">36.1%</span>
+            <span class="text-gray-500 text-sm ml-2">전체 가구 대비 1인가구 비율</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="problem-card reveal-up" style="transition-delay:0.2s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-8 h-full hover:border-warm-600/30 transition-all duration-300 hover:bg-navy-800/70 group">
+          <div class="w-12 h-12 rounded-xl bg-orange-900/30 border border-orange-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-brain text-orange-400 text-lg"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">침묵하는 우울</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4">남성은 감정을 드러내지 않도록 훈련받았습니다. 10년 만에 청년 우울증 환자 3배가 증가했지만, 여전히 대부분은 침묵합니다.</p>
+          <div class="mt-auto pt-4 border-t border-navy-700/40">
+            <span class="text-orange-400 text-2xl font-bold">3배↑</span>
+            <span class="text-gray-500 text-sm ml-2">10년간 청년 우울증 증가율</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="problem-card reveal-up" style="transition-delay:0.3s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-8 h-full hover:border-warm-600/30 transition-all duration-300 hover:bg-navy-800/70 group">
+          <div class="w-12 h-12 rounded-xl bg-yellow-900/30 border border-yellow-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-door-closed text-yellow-400 text-lg"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">상담의 문턱</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-4">심리상담을 경험한 남성은 전체의 13%에 불과합니다. "나 약한 놈 아니야"라는 자존심이 삶의 질을 망가뜨리고 있습니다.</p>
+          <div class="mt-auto pt-4 border-t border-navy-700/40">
+            <span class="text-yellow-400 text-2xl font-bold">87%</span>
+            <span class="text-gray-500 text-sm ml-2">심리상담 미경험 남성 비율</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Solution Bridge -->
+    <div class="solution-bridge reveal-up bg-gradient-to-r from-navy-800/80 to-navy-800/60 border border-warm-600/20 rounded-3xl p-10 lg:p-14 text-center max-w-4xl mx-auto">
+      <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-warm-500 to-warm-600 flex items-center justify-center mx-auto mb-6 shadow-lg shadow-warm-500/20">
+        <i class="fas fa-link text-navy-950 text-2xl"></i>
+      </div>
+      <h3 class="text-white font-bold text-2xl md:text-3xl mb-4">그래서 Mr. Respect가 만들어졌습니다.</h3>
+      <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
+        치료가 아닌 <strong class="text-warm-300">동반</strong>. 진단이 아닌 <strong class="text-warm-300">대화</strong>. 당신이 약한 게 아니라,<br class="hidden md:block"/>
+        세상이 당신에게 너무 많은 것을 혼자 짊어지게 했을 뿐입니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     3 PILLARS SECTION
+═══════════════════════════════════════════ -->
+<section id="pillars" class="py-24 lg:py-32 bg-navy-950 relative overflow-hidden">
+  <div class="absolute inset-0 pillars-pattern opacity-[0.04]"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">3 PILLARS OF JOURNEY</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight">
+        세 가지 여정으로<br/><span class="text-warm-300">한 사람의 삶이 달라집니다.</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">AI 진단부터 전문가 매칭, 오프라인 동반까지. 분절된 서비스가 아닌 하나의 케어 사이클로 연결됩니다.</p>
+    </div>
+
+    <!-- Journey Flow -->
+    <div class="flex flex-col lg:flex-row gap-8 mb-16">
+      <!-- Pillar 01 -->
+      <div class="pillar-card reveal-left flex-1 group cursor-default" style="transition-delay:0.1s">
+        <div class="bg-gradient-to-b from-navy-800/80 to-navy-900/60 border border-navy-700/50 group-hover:border-blue-500/40 rounded-2xl p-8 h-full transition-all duration-400 hover:shadow-xl hover:shadow-blue-900/20">
+          <div class="pillar-number text-7xl font-serif font-bold text-navy-700/60 group-hover:text-blue-900/60 transition-colors mb-4 leading-none">01</div>
+          <div class="w-14 h-14 rounded-2xl bg-blue-900/40 border border-blue-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-comments text-blue-400 text-xl"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-2">심리상담 · 코칭</h3>
+          <p class="text-warm-400 text-sm font-medium mb-4">PILLAR 01 · Counseling</p>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">AI 사전진단(PHQ-9, GAD-7)으로 맞춤 전문가를 연결합니다. 화상·대면 상담과 주간 텍스트 코칭으로 꾸준한 케어를 받으세요.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-blue-400 text-xs flex-shrink-0"></i> AI 사전 심리 진단 (36문항)</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-blue-400 text-xs flex-shrink-0"></i> 전문가 화상 상담 (50분)</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-blue-400 text-xs flex-shrink-0"></i> 주간 텍스트 코칭 케어</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-blue-400 text-xs flex-shrink-0"></i> 세션 요약 및 행동 미션</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Arrow -->
+      <div class="hidden lg:flex items-center justify-center w-8 flex-shrink-0">
+        <div class="flex flex-col items-center gap-2 text-navy-700">
+          <div class="w-px h-16 bg-gradient-to-b from-transparent via-navy-600 to-transparent"></div>
+          <i class="fas fa-chevron-right text-navy-600 text-sm"></i>
+          <div class="w-px h-16 bg-gradient-to-b from-transparent via-navy-600 to-transparent"></div>
+        </div>
+      </div>
+
+      <!-- Pillar 02 -->
+      <div class="pillar-card reveal-up flex-1 group cursor-default" style="transition-delay:0.2s">
+        <div class="bg-gradient-to-b from-navy-800/80 to-navy-900/60 border border-navy-700/50 group-hover:border-warm-500/40 rounded-2xl p-8 h-full transition-all duration-400 hover:shadow-xl hover:shadow-warm-900/20">
+          <div class="pillar-number text-7xl font-serif font-bold text-navy-700/60 group-hover:text-warm-900/60 transition-colors mb-4 leading-none">02</div>
+          <div class="w-14 h-14 rounded-2xl bg-warm-900/40 border border-warm-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-leaf text-warm-400 text-xl"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-2">마음챙김 루틴</h3>
+          <p class="text-warm-400 text-sm font-medium mb-4">PILLAR 02 · Mindfulness</p>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">하루 3분의 마음챙김으로 시작합니다. 명상, 저널링, 수면·감정 트래킹과 GPT-4 기반 AI 코치가 매일 곁에 있습니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-warm-400 text-xs flex-shrink-0"></i> 30초 감정 체크인</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-warm-400 text-xs flex-shrink-0"></i> 가이드 명상 (3~20분)</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-warm-400 text-xs flex-shrink-0"></i> 감정 저널링 & 수면 트래킹</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-warm-400 text-xs flex-shrink-0"></i> AI 라이프 코치 챗봇</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Arrow -->
+      <div class="hidden lg:flex items-center justify-center w-8 flex-shrink-0">
+        <div class="flex flex-col items-center gap-2 text-navy-700">
+          <div class="w-px h-16 bg-gradient-to-b from-transparent via-navy-600 to-transparent"></div>
+          <i class="fas fa-chevron-right text-navy-600 text-sm"></i>
+          <div class="w-px h-16 bg-gradient-to-b from-transparent via-navy-600 to-transparent"></div>
+        </div>
+      </div>
+
+      <!-- Pillar 03 -->
+      <div class="pillar-card reveal-right flex-1 group cursor-default" style="transition-delay:0.3s">
+        <div class="bg-gradient-to-b from-navy-800/80 to-navy-900/60 border border-navy-700/50 group-hover:border-green-500/40 rounded-2xl p-8 h-full transition-all duration-400 hover:shadow-xl hover:shadow-green-900/20">
+          <div class="pillar-number text-7xl font-serif font-bold text-navy-700/60 group-hover:text-green-900/60 transition-colors mb-4 leading-none">03</div>
+          <div class="w-14 h-14 rounded-2xl bg-green-900/40 border border-green-700/30 flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+            <i class="fas fa-users text-green-400 text-xl"></i>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-2">관계확장 · 동반</h3>
+          <p class="text-warm-400 text-sm font-medium mb-4">PILLAR 03 · Connection</p>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">취미·여가를 매개로 한 안전한 첫 만남. 낚시, 등산, 독서 등 소그룹 오프라인 모임으로 자연스럽게 관계를 넓혀갑니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-green-400 text-xs flex-shrink-0"></i> 취미 기반 소그룹 모임</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-green-400 text-xs flex-shrink-0"></i> 주말 워크숍 & 1박2일 리트릿</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-green-400 text-xs flex-shrink-0"></i> 3중 신원 검증 시스템</li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm"><i class="fas fa-check-circle text-green-400 text-xs flex-shrink-0"></i> 전문 퍼실리테이터 동반</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Care Loop -->
+    <div class="reveal-up bg-navy-800/40 border border-navy-700/30 rounded-2xl p-8 lg:p-10 text-center">
+      <p class="text-gray-500 text-xs tracking-widest uppercase mb-3">Hybrid Care Loop</p>
+      <h4 class="text-white font-bold text-xl mb-2">AI 진단 → 전문가 매칭 → 마음챙김 → 오프라인 동반 → 성장</h4>
+      <p class="text-gray-500 text-sm">분절된 서비스가 아닌, 하나로 이어진 케어 사이클</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MENTORS SECTION
+═══════════════════════════════════════════ -->
+<section id="mentors" class="py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950 to-navy-900/80"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">EXPERT MENTORS</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight">
+        전문가들이<br/><span class="text-warm-300">당신 곁에 섭니다.</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">심리 전문가, 정신건강의학과 전문의, 운동 처방사, 삶의 경험자 멘토. 다양한 분야의 전문가가 함께합니다.</p>
+    </div>
+
+    <!-- Mentor Cards -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      
+      <div class="mentor-card reveal-up group" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-6 h-full hover:border-blue-500/30 transition-all duration-300 hover:bg-navy-800/80 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-blue-900/40 border border-blue-700/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform">
+            <i class="fas fa-user-graduate text-blue-400 text-2xl"></i>
+          </div>
+          <span class="inline-block bg-blue-900/40 text-blue-400 text-xs px-3 py-1 rounded-full mb-3">자격 검증</span>
+          <h3 class="text-white font-bold text-lg mb-3">심리 상담사</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">임상심리사·상담심리사. 개인별 맞춤 심리치료 및 인지행동치료(CBT) 전문 케어.</p>
+        </div>
+      </div>
+      <div class="mentor-card reveal-up group" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-6 h-full hover:border-purple-500/30 transition-all duration-300 hover:bg-navy-800/80 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-purple-900/40 border border-purple-700/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform">
+            <i class="fas fa-stethoscope text-purple-400 text-2xl"></i>
+          </div>
+          <span class="inline-block bg-purple-900/40 text-purple-400 text-xs px-3 py-1 rounded-full mb-3">전문의</span>
+          <h3 class="text-white font-bold text-lg mb-3">정신건강의학과</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">전문의가 직접 참여하는 의료 기반 케어. 필요시 약물치료 연계까지 지원합니다.</p>
+        </div>
+      </div>
+      <div class="mentor-card reveal-up group" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-6 h-full hover:border-green-500/30 transition-all duration-300 hover:bg-navy-800/80 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-green-900/40 border border-green-700/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform">
+            <i class="fas fa-dumbbell text-green-400 text-2xl"></i>
+          </div>
+          <span class="inline-block bg-green-900/40 text-green-400 text-xs px-3 py-1 rounded-full mb-3">국가자격</span>
+          <h3 class="text-white font-bold text-lg mb-3">운동 처방사</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">신체 활동을 통한 정신 건강 회복. 운동 처방부터 실천 루틴까지 1:1 지원합니다.</p>
+        </div>
+      </div>
+      <div class="mentor-card reveal-up group" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-6 h-full hover:border-warm-500/30 transition-all duration-300 hover:bg-navy-800/80 text-center">
+          <div class="w-16 h-16 rounded-2xl bg-warm-900/40 border border-warm-700/30 flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform">
+            <i class="fas fa-handshake text-warm-400 text-2xl"></i>
+          </div>
+          <span class="inline-block bg-warm-900/40 text-warm-400 text-xs px-3 py-1 rounded-full mb-3">커뮤니티</span>
+          <h3 class="text-white font-bold text-lg mb-3">라이프 멘토</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">사회적 효능감을 가진 현직 직장인 멘토. 현실적인 조언과 공감을 제공합니다.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Badges -->
+    <div class="reveal-up grid grid-cols-2 md:grid-cols-4 gap-4">
+      
+      <div class="flex items-center gap-3 bg-navy-800/40 border border-navy-700/30 rounded-xl p-4">
+        <div class="w-9 h-9 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+          <i class="fas fa-shield-alt text-warm-400 text-sm"></i>
+        </div>
+        <div>
+          <p class="text-white text-sm font-medium">완전 익명 보장</p>
+          <p class="text-gray-500 text-xs">개인정보 철저 보호</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 bg-navy-800/40 border border-navy-700/30 rounded-xl p-4">
+        <div class="w-9 h-9 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+          <i class="fas fa-certificate text-warm-400 text-sm"></i>
+        </div>
+        <div>
+          <p class="text-white text-sm font-medium">자격 검증 완료</p>
+          <p class="text-gray-500 text-xs">모든 전문가 인증</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 bg-navy-800/40 border border-navy-700/30 rounded-xl p-4">
+        <div class="w-9 h-9 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+          <i class="fas fa-lock text-warm-400 text-sm"></i>
+        </div>
+        <div>
+          <p class="text-white text-sm font-medium">보안 통신</p>
+          <p class="text-gray-500 text-xs">E2E 암호화 적용</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3 bg-navy-800/40 border border-navy-700/30 rounded-xl p-4">
+        <div class="w-9 h-9 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+          <i class="fas fa-star text-warm-400 text-sm"></i>
+        </div>
+        <div>
+          <p class="text-white text-sm font-medium">상호 평가 시스템</p>
+          <p class="text-gray-500 text-xs">투명한 품질 관리</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PROGRAMS SECTION
+═══════════════════════════════════════════ -->
+<section id="programs" class="py-24 lg:py-32 bg-navy-950 relative overflow-hidden">
+  <div class="absolute inset-0 programs-pattern opacity-[0.03]"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">PROGRAMS</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight">
+        당신의 속도로,<br/><span class="text-warm-300">원하는 방식으로.</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">온라인 마음챙김부터 오프라인 동반 여정까지, 당신이 편한 방식부터 시작하세요.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="program-card reveal-up group" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-blue-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-blue-900/40 border border-blue-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-mobile-alt text-blue-400 text-lg"></i>
+            </div>
+            <span class="bg-blue-900/40 text-blue-300 text-xs px-3 py-1 rounded-full border border-blue-700/20">온라인</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">하루 3분 마음챙김</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">언제 어디서나. 짧은 명상, 감정 체크인, 저널링으로 매일의 루틴을 만듭니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>30초 감정 체크인</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>가이드 명상 콘텐츠</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>AI 코치 챗봇</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>감정 트래킹 리포트</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program-card reveal-up group" style="transition-delay:0.2s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-purple-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-purple-900/40 border border-purple-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-video text-purple-400 text-lg"></i>
+            </div>
+            <span class="bg-purple-900/40 text-purple-300 text-xs px-3 py-1 rounded-full border border-purple-700/20">화상 상담</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">1:1 전문가 상담</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">집에서 편안하게, 검증된 전문가와 50분간 깊은 대화를 나눕니다. 완전 익명으로 진행됩니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>AI 사전 매칭 진단</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>화상 상담 50분</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>세션 요약 제공</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>후속 텍스트 케어</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program-card reveal-up group" style="transition-delay:0.3s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-green-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-green-900/40 border border-green-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-map-marker-alt text-green-400 text-lg"></i>
+            </div>
+            <span class="bg-green-900/40 text-green-300 text-xs px-3 py-1 rounded-full border border-green-700/20">오프라인</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">소그룹 동반 모임</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">취미를 공유하는 3~8명의 소그룹으로 자연스럽게 만납니다. 낚시, 등산, 독서, 영화 등 다양한 활동으로.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>취미 기반 매칭</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>전문 퍼실리테이터</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>3중 신원 검증</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>안전한 첫 만남</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program-card reveal-up group" style="transition-delay:0.4s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-warm-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-warm-900/40 border border-warm-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-campground text-warm-400 text-lg"></i>
+            </div>
+            <span class="bg-warm-900/40 text-warm-300 text-xs px-3 py-1 rounded-full border border-warm-700/20">리트릿</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">1박 2일 케어 리트릿</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">자연 속에서 전문가와 함께하는 집중 힐링 리트릿. 깊은 성찰과 진정한 연결을 경험합니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>전문가 동반 프로그램</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>명상 & 자연 치유</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>소그룹 나눔 세션</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>지속 연결 지원</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program-card reveal-up group" style="transition-delay:0.5s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-blue-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-blue-900/40 border border-blue-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-building text-blue-400 text-lg"></i>
+            </div>
+            <span class="bg-blue-900/40 text-blue-300 text-xs px-3 py-1 rounded-full border border-blue-700/20">B2B · EAP</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">기업 임직원 케어</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">직원의 정신 건강이 곧 기업의 성과입니다. 임직원 심리 지원 프로그램을 기업 맞춤 제공합니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>전사 마음챙김 프로그램</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>임원 1:1 코칭</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>번아웃 예방 워크숍</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>연간 리포트 제공</li>
+          </ul>
+        </div>
+      </div>
+      <div class="program-card reveal-up group" style="transition-delay:0.6s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-7 h-full hover:border-green-500/30 transition-all duration-300 hover:bg-navy-800/80">
+          <div class="flex items-start justify-between mb-5">
+            <div class="w-12 h-12 rounded-xl bg-green-900/40 border border-green-700/30 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <i class="fas fa-landmark text-green-400 text-lg"></i>
+            </div>
+            <span class="bg-green-900/40 text-green-300 text-xs px-3 py-1 rounded-full border border-green-700/20">B2G · 지자체</span>
+          </div>
+          <h3 class="text-white font-bold text-xl mb-3">지자체 협력 사업</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5">1인가구 지원 사업, 고독사 예방, 청년 정신건강 지원 사업에 전문 서비스를 위탁 운영합니다.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>1인가구 지원 연계</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>고독사 예방 프로그램</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>청년 정신건강 사업</li><li class="flex items-center gap-2 text-gray-500 text-sm"><i class="fas fa-angle-right text-warm-500 text-xs flex-shrink-0"></i>정책 기반 운영</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PRICING SECTION
+═══════════════════════════════════════════ -->
+<section id="pricing" class="py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950 to-navy-900/60"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">PRICING</span>
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 leading-tight">
+        부담 없이,<br/><span class="text-warm-300">당신만의 속도로 시작하세요.</span>
+      </h2>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto">첫 상담은 무료입니다. 더 깊은 케어가 필요하면 그때 선택하시면 됩니다.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      <!-- Free -->
+      <div class="pricing-card reveal-up" style="transition-delay:0.1s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-8 h-full">
+          <p class="text-gray-400 text-sm font-medium mb-2">FREE</p>
+          <h3 class="text-white font-bold text-2xl mb-1">무료 체험</h3>
+          <div class="my-5">
+            <span class="text-4xl font-bold text-white">₩0</span>
+            <span class="text-gray-500 text-sm ml-2">/ 영구</span>
+          </div>
+          <p class="text-gray-500 text-sm mb-6">먼저 느껴보세요. 부담 없이.</p>
+          <ul class="space-y-3 mb-8">
+            
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>첫 상담 무료 (30분)
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>AI 심리 진단 1회
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>마음챙김 콘텐츠 7일
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>커뮤니티 열람
+            </li>
+          </ul>
+          <a href="#contact" class="btn-secondary block text-center py-3 rounded-full font-medium">무료로 시작하기</a>
+        </div>
+      </div>
+
+      <!-- Care -->
+      <div class="pricing-card reveal-up relative" style="transition-delay:0.2s">
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-warm-500 to-warm-600 text-navy-950 text-xs font-bold px-4 py-1.5 rounded-full shadow-lg">가장 인기</div>
+        <div class="bg-gradient-to-b from-navy-700/60 to-navy-800/60 border-2 border-warm-500/50 rounded-2xl p-8 h-full shadow-xl shadow-warm-900/20">
+          <p class="text-warm-400 text-sm font-medium mb-2">CARE</p>
+          <h3 class="text-white font-bold text-2xl mb-1">케어 멤버십</h3>
+          <div class="my-5">
+            <span class="text-4xl font-bold text-warm-300">₩19,900</span>
+            <span class="text-gray-500 text-sm ml-2">/ 월</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-6">매일의 마음챙김 루틴을 완성하세요.</p>
+          <ul class="space-y-3 mb-8">
+            
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>무제한 마음챙김 콘텐츠
+            </li>
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>AI 라이프 코치 챗봇
+            </li>
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>감정·수면 트래킹
+            </li>
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>주간 리포트
+            </li>
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>커뮤니티 전체 이용
+            </li>
+            <li class="flex items-center gap-2 text-gray-300 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>소그룹 모임 월 1회
+            </li>
+          </ul>
+          <a href="#contact" class="btn-primary block text-center py-3 rounded-full font-medium">케어 시작하기</a>
+        </div>
+      </div>
+
+      <!-- Pro -->
+      <div class="pricing-card reveal-up" style="transition-delay:0.3s">
+        <div class="bg-navy-800/50 border border-navy-700/40 rounded-2xl p-8 h-full">
+          <p class="text-gray-400 text-sm font-medium mb-2">PRO</p>
+          <h3 class="text-white font-bold text-2xl mb-1">전문가 케어 패키지</h3>
+          <div class="my-5">
+            <span class="text-4xl font-bold text-white">₩189,000</span>
+            <span class="text-gray-500 text-sm ml-2">/ 월</span>
+          </div>
+          <p class="text-gray-500 text-sm mb-6">전문가와 함께하는 집중 케어.</p>
+          <ul class="space-y-3 mb-8">
+            
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>케어 멤버십 전체 포함
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>전문가 화상 상담 월 3회
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>주간 텍스트 코칭
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>1:1 행동 미션
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>소그룹 모임 무제한
+            </li>
+            <li class="flex items-center gap-2 text-gray-400 text-sm">
+              <i class="fas fa-check text-warm-400 text-xs flex-shrink-0"></i>우선 예약 권한
+            </li>
+          </ul>
+          <a href="#contact" class="btn-secondary block text-center py-3 rounded-full font-medium">전문가 케어 신청</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add-ons -->
+    <div class="reveal-up mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+      
+      <div class="bg-navy-800/40 border border-navy-700/30 rounded-xl p-4 text-center">
+        <p class="text-gray-400 text-xs mb-1">단회 화상 상담</p>
+        <p class="text-warm-300 font-bold text-sm">₩75,000 / 회</p>
+      </div>
+      <div class="bg-navy-800/40 border border-navy-700/30 rounded-xl p-4 text-center">
+        <p class="text-gray-400 text-xs mb-1">주말 워크숍</p>
+        <p class="text-warm-300 font-bold text-sm">₩65,000 / 회</p>
+      </div>
+      <div class="bg-navy-800/40 border border-navy-700/30 rounded-xl p-4 text-center">
+        <p class="text-gray-400 text-xs mb-1">1박2일 리트릿</p>
+        <p class="text-warm-300 font-bold text-sm">₩380,000 / 회</p>
+      </div>
+      <div class="bg-navy-800/40 border border-navy-700/30 rounded-xl p-4 text-center">
+        <p class="text-gray-400 text-xs mb-1">정기 커뮤니티</p>
+        <p class="text-warm-300 font-bold text-sm">₩29,000 / 월</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TESTIMONIAL / PERSONA SECTION
+═══════════════════════════════════════════ -->
+<section class="py-24 lg:py-32 bg-navy-950 relative overflow-hidden">
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="text-center mb-16 reveal-up">
+      <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-5">REAL STORIES</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-5">
+        그들의 이야기가<br/><span class="text-warm-300">당신의 이야기일 수 있습니다.</span>
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div class="persona-card reveal-left">
+        <div class="bg-navy-800/60 border border-navy-700/40 rounded-2xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center text-white font-bold text-xl">민</div>
+            <div>
+              <p class="text-white font-bold">민서 씨 · 28세</p>
+              <p class="text-gray-500 text-sm">서울 직장인 · 1인가구 3년차</p>
+            </div>
+            <div class="ml-auto flex gap-0.5">
+              <i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i>
+            </div>
+          </div>
+          <p class="text-gray-300 text-base leading-relaxed italic">"야근하고 집에 오면 아무도 없어요. 번아웃인지 우울증인지도 몰랐는데, AI 진단 받고 나서야 '아, 내가 많이 지쳐있구나' 알게 됐어요. 상담사 선생님이 판단 없이 들어줘서 그게 제일 좋았어요."</p>
+          <div class="mt-5 pt-5 border-t border-navy-700/40 flex gap-4 text-sm text-gray-500">
+            <span><i class="fas fa-check-circle text-green-400 mr-1"></i>케어 멤버십 3개월</span>
+            <span><i class="fas fa-check-circle text-green-400 mr-1"></i>소그룹 모임 참여</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="persona-card reveal-right">
+        <div class="bg-navy-800/60 border border-navy-700/40 rounded-2xl p-8">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-14 h-14 rounded-full bg-gradient-to-br from-warm-600 to-warm-800 flex items-center justify-center text-white font-bold text-xl">기</div>
+            <div>
+              <p class="text-white font-bold">기훈 씨 · 52세</p>
+              <p class="text-gray-500 text-sm">중소기업 부장 · 이혼 후 혼자</p>
+            </div>
+            <div class="ml-auto flex gap-0.5">
+              <i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i><i class="fas fa-star text-warm-400 text-xs"></i>
+            </div>
+          </div>
+          <p class="text-gray-300 text-base leading-relaxed italic">"나이 먹어서 상담이요? 처음엔 웃겼어요. 근데 낚시 모임 나갔다가 비슷한 처지 남자들 만나고, 가볍게 밥 한번 먹고 나서 뭔가 달라졌어요. 내가 이상한 게 아니었구나."</p>
+          <div class="mt-5 pt-5 border-t border-navy-700/40 flex gap-4 text-sm text-gray-500">
+            <span><i class="fas fa-check-circle text-green-400 mr-1"></i>전문가 케어 패키지</span>
+            <span><i class="fas fa-check-circle text-green-400 mr-1"></i>낚시 소그룹 참여</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT / CTA SECTION
+═══════════════════════════════════════════ -->
+<section id="contact" class="py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-navy-900 via-navy-900/90 to-navy-950"></div>
+  <div class="absolute inset-0 contact-glow"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+      <!-- Left: CTA Copy -->
+      <div class="reveal-left">
+        <span class="inline-block bg-warm-500/10 border border-warm-500/20 text-warm-400 text-xs tracking-widest uppercase px-4 py-2 rounded-full mb-6">FREE CONSULTATION</span>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+          첫 걸음이<br/>가장 용기있는<br/><span class="text-warm-300">선택입니다.</span>
+        </h2>
+        <p class="text-gray-400 text-lg leading-relaxed mb-8">
+          30분 무료 상담으로 시작하세요.<br/>
+          어떤 이야기도 판단 없이 듣겠습니다.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-clock text-warm-400 text-sm"></i>
+            </div>
+            <p class="text-gray-400 text-sm">신청 후 <strong class="text-white">24시간 내</strong> 담당자가 연락드립니다.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-lock text-warm-400 text-sm"></i>
+            </div>
+            <p class="text-gray-400 text-sm">모든 정보는 <strong class="text-white">철저히 비밀 보장</strong>됩니다.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-warm-900/40 flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-gift text-warm-400 text-sm"></i>
+            </div>
+            <p class="text-gray-400 text-sm">첫 상담은 <strong class="text-white">완전 무료</strong>입니다. 부담 없이 신청하세요.</p>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="mt-10 bg-navy-800/50 border border-navy-700/40 rounded-xl p-5">
+          <p class="text-white font-medium text-sm mb-1">마음챙김 뉴스레터 구독</p>
+          <p class="text-gray-500 text-xs mb-3">매주 한 번, 남성을 위한 심리 인사이트를 보내드립니다.</p>
+          <form id="newsletter-form" class="flex gap-2">
+            <input type="email" id="newsletter-email" placeholder="이메일 주소 입력" class="flex-1 bg-navy-900/60 border border-navy-700/50 text-gray-300 text-sm px-4 py-2.5 rounded-full focus:outline-none focus:border-warm-500/50 placeholder-gray-600 min-w-0" />
+            <button type="submit" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium flex-shrink-0">구독</button>
+          </form>
+          <p id="newsletter-msg" class="text-xs mt-2 hidden"></p>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="reveal-right">
+        <div class="bg-navy-800/60 border border-navy-700/40 backdrop-blur rounded-2xl p-8">
+          <h3 class="text-white font-bold text-xl mb-1">무료 상담 신청</h3>
+          <p class="text-gray-500 text-sm mb-6">아래 정보를 남겨주시면 24시간 내 연락드리겠습니다.</p>
+          
+          <form id="consult-form" class="space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block text-gray-400 text-xs mb-1.5">이름 <span class="text-red-400">*</span></label>
+                <input type="text" id="f-name" name="name" placeholder="홍길동" required
+                  class="w-full bg-navy-900/60 border border-navy-700/50 text-gray-300 text-sm px-4 py-3 rounded-xl focus:outline-none focus:border-warm-500/50 placeholder-gray-600 transition-colors" />
+              </div>
+              <div>
+                <label class="block text-gray-400 text-xs mb-1.5">연락처 <span class="text-red-400">*</span></label>
+                <input type="tel" id="f-phone" name="phone" placeholder="010-0000-0000" required
+                  class="w-full bg-navy-900/60 border border-navy-700/50 text-gray-300 text-sm px-4 py-3 rounded-xl focus:outline-none focus:border-warm-500/50 placeholder-gray-600 transition-colors" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-gray-400 text-xs mb-1.5">이메일</label>
+              <input type="email" id="f-email" name="email" placeholder="example@email.com"
+                class="w-full bg-navy-900/60 border border-navy-700/50 text-gray-300 text-sm px-4 py-3 rounded-xl focus:outline-none focus:border-warm-500/50 placeholder-gray-600 transition-colors" />
+            </div>
+
+            <div>
+              <label class="block text-gray-400 text-xs mb-1.5">주요 고민 (선택)</label>
+              <div class="grid grid-cols-2 gap-2">
+                
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="고독·외로움" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>고독·외로움
+                </label>
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="번아웃·무기력" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>번아웃·무기력
+                </label>
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="관계·소통" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>관계·소통
+                </label>
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="우울·불안" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>우울·불안
+                </label>
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="자존감" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>자존감
+                </label>
+                <label class="concern-label flex items-center gap-2 bg-navy-900/60 border border-navy-700/40 rounded-lg px-3 py-2 cursor-pointer hover:border-warm-500/40 transition-colors text-sm text-gray-400 hover:text-gray-300">
+                  <input type="radio" name="concern" value="기타" class="hidden concern-radio" /><span class="concern-indicator w-3 h-3 rounded-full border border-navy-600 flex-shrink-0"></span>기타
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-gray-400 text-xs mb-1.5">전달하고 싶은 말 (선택)</label>
+              <textarea id="f-message" name="message" rows="3" placeholder="편하게 적어주세요. 판단하지 않겠습니다."
+                class="w-full bg-navy-900/60 border border-navy-700/50 text-gray-300 text-sm px-4 py-3 rounded-xl focus:outline-none focus:border-warm-500/50 placeholder-gray-600 transition-colors resize-none"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn-primary w-full py-4 rounded-xl font-medium text-base inline-flex items-center justify-center gap-2">
+              <i class="fas fa-paper-plane text-sm"></i>
+              무료 상담 신청하기
+            </button>
+          </form>
+
+          <p id="form-msg" class="text-center text-sm mt-3 hidden"></p>
+
+          <p class="text-center text-gray-600 text-xs mt-4">개인정보는 상담 목적으로만 사용되며, 서비스 종료 시 즉시 폐기됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="bg-navy-950 border-t border-navy-800/60 py-12">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="grid md:grid-cols-4 gap-8 mb-10">
+      <!-- Brand -->
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-warm-400 to-warm-600 flex items-center justify-center">
+            <span class="font-serif text-navy-950 font-bold text-base">M</span>
+          </div>
+          <div>
+            <span class="text-white font-bold text-base tracking-widest">MR.RESPECT</span>
+            <span class="text-warm-400 text-xs ml-2">미스터 리스펙트</span>
+          </div>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed max-w-xs">
+          고독과 단절을 겪는 대한민국 남성을 위한 심리케어·마음챙김·관계확장 통합 동반 플랫폼.
+        </p>
+        <p class="text-gray-600 text-xs mt-4 italic">"마음을 잇다, 관계를 잇다, 삶을 잇다."</p>
+      </div>
+
+      <!-- Links -->
+      <div>
+        <p class="text-white text-sm font-medium mb-4">서비스</p>
+        <ul class="space-y-2">
+          <li><a href="#about" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">서비스 소개</a></li><li><a href="#about" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">3가지 여정</a></li><li><a href="#about" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">전문가 소개</a></li><li><a href="#about" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">프로그램</a></li><li><a href="#about" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">요금제</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-white text-sm font-medium mb-4">회사</p>
+        <ul class="space-y-2">
+          <li><a href="#contact" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">서비스 정책</a></li><li><a href="#contact" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">개인정보처리방침</a></li><li><a href="#contact" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">이용약관</a></li><li><a href="#contact" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">파트너십 문의</a></li><li><a href="#contact" class="text-gray-500 text-sm hover:text-warm-300 transition-colors">채용</a></li>
+        </ul>
+        <div class="mt-6">
+          <p class="text-white text-sm font-medium mb-3">문의</p>
+          <a href="mailto:hello@mrrespect.kr" class="text-gray-500 text-sm hover:text-warm-300 transition-colors block">hello@mrrespect.kr</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-navy-800/60 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-center md:text-left">
+        <p class="text-gray-600 text-xs">© 2026 MR.RESPECT INC. All rights reserved.</p>
+        <p class="text-gray-700 text-xs mt-1">대표자: KI-HOOH, SEONG · 서울특별시</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#" aria-label="Instagram" class="w-8 h-8 rounded-full border border-navy-700 flex items-center justify-center text-gray-500 hover:text-warm-300 hover:border-warm-500/40 transition-colors">
+          <i class="fab fa-instagram text-xs"></i>
+        </a>
+        <a href="#" aria-label="YouTube" class="w-8 h-8 rounded-full border border-navy-700 flex items-center justify-center text-gray-500 hover:text-warm-300 hover:border-warm-500/40 transition-colors">
+          <i class="fab fa-youtube text-xs"></i>
+        </a>
+        <a href="#" aria-label="KakaoTalk" class="w-8 h-8 rounded-full border border-navy-700 flex items-center justify-center text-gray-500 hover:text-warm-300 hover:border-warm-500/40 transition-colors">
+          <i class="fas fa-comment text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     FLOATING CTA BUTTON
+═══════════════════════════════════════════ -->
+<a href="#contact" id="floating-cta" class="fixed bottom-8 right-8 z-40 btn-primary px-5 py-3.5 rounded-full font-medium text-sm shadow-2xl inline-flex items-center gap-2 opacity-0 translate-y-4 transition-all duration-300">
+  <i class="fas fa-calendar-check text-sm"></i>
+  <span>무료 상담</span>
+</a>
+
+<!-- Scripts -->
+<script src="/static/app.js"></script>
+</body>
+</html>
